@@ -32,3 +32,7 @@ Conventions for human contributors and AI agents working on this repository.
 
 - No `git add -A` or `git add .`. Stage only the files you changed.
 - No `git commit --no-verify`. No force pushes. No history rewriting on shared branches.
+
+## Release runners
+
+Keep ordinary CI, pull requests, forks and issue events on free GitHub-hosted runners. Release preparation also runs on GitHub until an InstaBox probe succeeds. Keep credentials and signing on GitHub. Upload only verified tarballs without checking out or building source. Use manual dispatch with dry run enabled to rehearse offline.
